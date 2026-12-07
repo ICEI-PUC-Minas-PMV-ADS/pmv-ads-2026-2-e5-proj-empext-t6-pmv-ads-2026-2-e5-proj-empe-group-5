@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/d479477d-0d3d-49a3-9089-6b9e6b73d911
 # Etapa 1 - Apresentação da proposta da Solução
 
 ## Slide de apresentação
@@ -35,7 +34,9 @@ https://github.com/user-attachments/assets/f33a7247-966e-47e9-8318-0b41749cb545
 
 ## Feedback do parceiro:
 
-https://github.com/user-attachments/assets/5582357d-6e63-4833-a4ab-1fcca21649b3
+
+https://github.com/user-attachments/assets/d479477d-0d3d-49a3-9089-6b9e6b73d911
+
 
 
 https://github.com/user-attachments/assets/f73df6ca-fb9e-4ac7-894b-4512626bcee2
