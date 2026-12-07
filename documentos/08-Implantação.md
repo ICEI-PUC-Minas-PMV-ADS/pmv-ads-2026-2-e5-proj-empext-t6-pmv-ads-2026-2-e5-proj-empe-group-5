@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35954096/README.md)
 # Implantação do Software — E-Maintenance (PCM)
 
 Projeto de extensão — Análise e Desenvolvimento de Sistemas (Grupo 5) · Parceiro: E-Maintenance
